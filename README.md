@@ -35,4 +35,12 @@ Keep the two copies byte-identical: change a component in both repos in the same
 
 The full design record is in `DESIGN.md` in the `your-council-design` repo.
 
+## Deploy
+
+Spacefast starts builds by hand for now. Auto build is off.
+To publish a change:
+
+1. Commit and push to `main`.
+2. Open the Spacefast Builds page and click **Build Now**.
+
 Live site: <https://your-council-wireframes-docs.space.fast/>
