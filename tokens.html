@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design tokens – Your Council Wireframes docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="global-header">
+<div class="utility-bar"><div class="container"><ul><li><a href="https://your-council-wireframes-demo.space.fast/">View demo site</a></li></ul></div></div>
+<div class="container global-header__bar"><a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true"></span>Your Council Wireframes docs</a></div>
+</header>
+<div class="container docs">
+<nav class="docs-nav" aria-label="Documentation"><ul><li><a href="index.html">Overview</a></li><li><a href="components.html">Components</a></li><li><a href="tokens.html" aria-current="page">Design tokens</a></li><li><a href="roadmap.html">Roadmap</a></li></ul></nav>
+<main id="main-content" class="docs-main">
+<h1>Design tokens</h1>
+<p>Components use the semantic aliases, never the raw greys. Moving to the style guide stage is a token-file swap, not a component rewrite.</p>
+<section aria-labelledby="t-grey"><h2 id="t-grey">Greyscale ramp</h2>
+<table><thead><tr><th>Token</th><th>Value</th></tr></thead><tbody>
+<tr><td><span class="swatch" style="background:var(--grey-0)"></span><code>--grey-0</code></td><td>#ffffff</td></tr>
+<tr><td><span class="swatch" style="background:var(--grey-10)"></span><code>--grey-10</code></td><td>#f5f5f5</td></tr>
+<tr><td><span class="swatch" style="background:var(--grey-20)"></span><code>--grey-20</code></td><td>#e0e0e0</td></tr>
+<tr><td><span class="swatch" style="background:var(--grey-40)"></span><code>--grey-40</code></td><td>#b0b0b0</td></tr>
+<tr><td><span class="swatch" style="background:var(--grey-60)"></span><code>--grey-60</code></td><td>#757575</td></tr>
+<tr><td><span class="swatch" style="background:var(--grey-80)"></span><code>--grey-80</code></td><td>#333333</td></tr>
+<tr><td><span class="swatch" style="background:var(--grey-100)"></span><code>--grey-100</code></td><td>#000000</td></tr></tbody></table></section>
+<section aria-labelledby="t-sem"><h2 id="t-sem">Semantic aliases</h2>
+<table><thead><tr><th>Token</th><th>Points to</th></tr></thead><tbody>
+<tr><td><code>--color-page-bg</code></td><td><code>--grey-10</code> (also the open header panel and active toggle)</td></tr>
+<tr><td><code>--color-surface</code></td><td><code>--grey-0</code> (cards, header, inputs, page feedback, footer)</td></tr>
+<tr><td><code>--color-surface-muted</code></td><td><code>--grey-20</code> (callout, code blocks, toggle hover)</td></tr>
+<tr><td><code>--color-page-header-bg</code></td><td><code>--grey-20</code> (full-width page header and homepage header band)</td></tr>
+<tr><td><code>--color-border</code></td><td><code>--grey-40</code> (inputs)</td></tr>
+<tr><td><code>--color-border-subtle</code></td><td><code>--grey-20</code> (cards, tiles, header divider, footer dividers)</td></tr>
+<tr><td><code>--color-border-strong</code></td><td><code>--grey-100</code> (buttons, active toggle underline, footer top rule)</td></tr>
+<tr><td><code>--color-text</code></td><td><code>--grey-100</code></td></tr>
+<tr><td><code>--color-text-muted</code></td><td><code>--grey-60</code> (clears 4.5:1 on white; go no lighter)</td></tr>
+<tr><td><code>--color-focus</code></td><td><code>--grey-100</code></td></tr>
+<tr><td><code>--color-topbar-bg</code></td><td><code>--grey-100</code> (header utility bar)</td></tr>
+<tr><td><code>--color-topbar-text</code></td><td><code>--grey-0</code></td></tr>
+<tr><td><code>--color-action-bg</code></td><td><code>--grey-100</code> (search submit button)</td></tr>
+<tr><td><code>--color-action-text</code></td><td><code>--grey-0</code></td></tr></tbody></table></section>
+<section aria-labelledby="t-face"><h2 id="t-face">Typeface</h2>
+<p>The wireframes use <strong>Atkinson Hyperlegible</strong>, a free typeface designed by the Braille Institute to maximise legibility for readers with low vision. That puts real weight behind the accessibility principles of this system, and it does not read as final branding, so it stays honest as a placeholder. It is a token (<code>--font-body</code>), so swapping in a council's brand typeface at the style guide stage is a one-line change.</p>
+<table><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody>
+<tr><td><code>--font-body</code></td><td>"Atkinson Hyperlegible", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif</td></tr>
+<tr><td>Weights</td><td>400 (regular) and 700 (bold) only. A medium weight renders as regular, so do not rely on one.</td></tr>
+<tr><td>Source</td><td>Google Fonts, loaded in the <code>&lt;head&gt;</code> of every page.</td></tr>
+<tr><td>Fallback</td><td>The system stack, so a page is never left without a legible typeface if the font fails to load.</td></tr></tbody></table>
+<p style="margin-top:var(--space-4)"><strong>Regular and bold sample:</strong> Report a problem with a street light. <strong>Il1 O0 rn m</strong> shows how distinct the letterforms are.</p>
+<pre><code>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet"&gt;</code></pre></section>
+<section aria-labelledby="t-type"><h2 id="t-type">Type scale</h2>
+<p>The type scale follows the <a href="https://design-system.service.gov.uk/styles/type-scale/">GOV.UK type scale</a>. Every point has a font size and a line height, and every line height is a multiple of 5px, which keeps a consistent vertical rhythm. Sizes change with screen width: the small-screen values are the default, and the large-screen values apply when the screen is wider than 640px (40rem). The tokens switch automatically, so components never need their own breakpoint for type.</p>
+<p>Always start from an existing style. If a new style is needed, align it with one of these points. Sizes are in <code>rem</code> so type resizes when zoomed. Pixels are shown here for clarity, assuming a 16px root.</p>
+<table><thead><tr><th>Point</th><th>Small screens</th><th>Large screens</th><th>Tokens</th><th>Used for</th><th>Sample</th></tr></thead><tbody>
+<tr><td>80</td><td>53px / 55px</td><td>80px / 80px</td><td><code>--text-80</code><br><code>--leading-80</code></td><td>Exceptional circumstances only</td><td><p class="type-sample" style="font-size:var(--text-80);line-height:var(--leading-80)">Aa</p></td></tr>
+<tr><td>48</td><td>32px / 35px</td><td>48px / 50px</td><td><code>--text-48</code><br><code>--leading-48</code></td><td>Page title (<code>h1</code>). GOV.UK extra large heading</td><td><p class="type-sample" style="font-size:var(--text-48);line-height:var(--leading-48)">Page title</p></td></tr>
+<tr><td>36</td><td>27px / 30px</td><td>36px / 40px</td><td><code>--text-36</code><br><code>--leading-36</code></td><td>Section heading (<code>h2</code>). GOV.UK large heading</td><td><p class="type-sample" style="font-size:var(--text-36);line-height:var(--leading-36)">Section heading</p></td></tr>
+<tr><td>27</td><td>21px / 25px</td><td>27px / 30px</td><td><code>--text-27</code><br><code>--leading-27</code></td><td>Exceptional circumstances only</td><td><p class="type-sample" style="font-size:var(--text-27);line-height:var(--leading-27)">Exceptional use</p></td></tr>
+<tr><td>24</td><td>21px / 25px</td><td>24px / 30px</td><td><code>--text-24</code><br><code>--leading-24</code></td><td>Subheadings (<code>h3</code>), card, callout, menu and footer headings, and the page header intro. GOV.UK medium heading and large body</td><td><p class="type-sample" style="font-size:var(--text-24);line-height:var(--leading-24)">Subheading</p></td></tr>
+<tr><td>19</td><td>19px / 25px</td><td>19px / 25px</td><td><code>--text-19</code><br><code>--leading-19</code></td><td>Body text (the page default). Bold for small headings. GOV.UK body and small heading</td><td><p class="type-sample" style="font-size:var(--text-19);line-height:var(--leading-19);font-weight:400">Body text sample</p></td></tr>
+<tr><td>16</td><td>16px / 20px</td><td>16px / 20px</td><td><code>--text-16</code><br><code>--leading-16</code></td><td>Small text: utility bar, breadcrumbs, task tiles, card links, notes, page feedback. GOV.UK small body</td><td><p class="type-sample" style="font-size:var(--text-16);line-height:var(--leading-16);font-weight:400">Small text sample</p></td></tr></tbody></table>
+<p style="margin-top:var(--space-4)">The previous named sizes (<code>--text-xs</code> to <code>--text-2xl</code>) are replaced by these tokens.</p></section>
+<section aria-labelledby="t-space"><h2 id="t-space">Spacing scale (4px base)</h2>
+<table><thead><tr><th>Token</th><th>Value</th></tr></thead><tbody>
+<tr><td><code>--space-1</code></td><td>0.25rem</td></tr><tr><td><code>--space-2</code></td><td>0.5rem</td></tr><tr><td><code>--space-3</code></td><td>0.75rem</td></tr><tr><td><code>--space-4</code></td><td>1rem</td></tr><tr><td><code>--space-6</code></td><td>1.5rem</td></tr><tr><td><code>--space-8</code></td><td>2rem</td></tr><tr><td><code>--space-12</code></td><td>3rem</td></tr></tbody></table></section>
+<section aria-labelledby="t-struct"><h2 id="t-struct">Structure</h2>
+<table><thead><tr><th>Token</th><th>Value</th><th>Note</th></tr></thead><tbody>
+<tr><td><code>--radius</code></td><td>0.375rem (6px)</td><td>Rounded corners on cards, tiles, buttons, inputs, callouts. The footer logo mark uses double this value</td></tr>
+<tr><td><code>--border-width</code></td><td>2px</td><td>Component edges. Borders define a component's shape and take up layout space</td></tr>
+<tr><td><code>--border-width-thin</code></td><td>1px</td><td>Hairline dividers (header, footer, utility bar) and small icon circles</td></tr>
+<tr><td><em>focus outline</em></td><td>3px</td><td>Outlines are reserved for keyboard focus, never for component edges</td></tr>
+<tr><td><code>--content-max-width</code></td><td>75rem</td><td>Provisional</td></tr>
+<tr><td><code>--bp-large</code></td><td>40rem</td><td>Provisional. CSS media queries use the literal value. The type scale, the grids, the header and footer panel and the docs sidebar all switch here</td></tr></tbody></table></section>
+</main></div>
+<footer class="site-footer"><div class="container"><p class="site-footer__note">Your Council Wireframes. Stage 1: structure only.</p></div></footer>
+</body>
+</html>
