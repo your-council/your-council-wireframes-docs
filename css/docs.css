@@ -1,0 +1,17 @@
+/* docs-only, additive on top of the shared tokens. Edited via source commit (incremental publish test). */
+.docs{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-8);padding-block:var(--space-6)}
+@media(min-width:40rem){.docs{grid-template-columns:14rem minmax(0,1fr)}}
+.docs-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-2)}
+.docs-nav a[aria-current=page]{font-weight:700;text-decoration:none}
+.docs-main{overflow-wrap:anywhere}
+.docs-main>section{margin-bottom:var(--space-12)}
+.preview{background:var(--color-surface);border:var(--border-width-thin) dashed var(--color-border);border-radius:var(--radius);padding:var(--space-4);margin-bottom:var(--space-3);display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:flex-start}
+.preview>*{max-width:100%}
+.preview--flush{display:block;padding:0;overflow:hidden}
+pre{margin:0 0 var(--space-3);overflow:auto;background:var(--color-surface-muted);border-radius:var(--radius);padding:var(--space-4);font-size:var(--text-16);line-height:var(--leading-16)}
+table{border-collapse:collapse;width:100%;font-size:var(--text-16);line-height:var(--leading-16);background:var(--color-surface)}
+th,td{border:var(--border-width-thin) solid var(--color-border-subtle);padding:var(--space-2) var(--space-3);text-align:left;vertical-align:top}
+th{background:var(--color-surface-muted)}
+.swatch{display:inline-block;width:1.25rem;height:1.25rem;border:var(--border-width-thin) solid var(--color-border-strong);vertical-align:middle;margin-right:var(--space-2)}
+code{font-size:.9em}
+.type-sample{margin:0;font-weight:700}
