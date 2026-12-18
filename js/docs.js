@@ -1,0 +1,2 @@
+/* docs-only: builds a copyable code sample under each [data-sample] preview. Load before components.js so samples show clean markup. */
+document.querySelectorAll('[data-sample]').forEach(function(el){var pre=document.createElement('pre'),code=document.createElement('code');code.textContent=el.innerHTML.trim();pre.append(code);var b=document.createElement('button');b.type='button';b.className='button';b.textContent='Copy code';b.addEventListener('click',function(){navigator.clipboard.writeText(code.textContent).then(function(){b.textContent='Copied'})});el.after(pre,b)});
