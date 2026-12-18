@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview – Your Council Wireframes docs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="global-header">
+<div class="utility-bar"><div class="container"><ul><li><a href="https://your-council-wireframes-demo.space.fast/">View demo site</a></li></ul></div></div>
+<div class="container global-header__bar"><a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true"></span>Your Council Wireframes docs</a></div>
+</header>
+<div class="container docs">
+<nav class="docs-nav" aria-label="Documentation"><ul><li><a href="index.html" aria-current="page">Overview</a></li><li><a href="components.html">Components</a></li><li><a href="tokens.html">Design tokens</a></li><li><a href="roadmap.html">Roadmap</a></li></ul></nav>
+<main id="main-content" class="docs-main">
+<h1>Overview</h1>
+<p>A wireframe system for prototyping local government website front-ends. It lets us test page structure, content hierarchy and navigation patterns before any visual design or brand is applied.</p>
+<section aria-labelledby="howto"><h2 id="howto">How to use this system</h2>
+<ol class="copy-list"><li>Find the component in <a href="components.html">Components</a>, then copy its markup.</li><li>Style with tokens only (see <a href="tokens.html">Design tokens</a>). Never hard-code colours, sizes or font sizes. Use a point on the type scale.</li><li>Never fork a component's CSS for one page. Add a <code>--modifier</code> class to the shared component instead.</li><li>Always give a form field a visible <code>&lt;label&gt;</code>. Never use placeholder text.</li><li>Keep header, breadcrumb or page header, callout, page feedback and footer untouched on new pages. Change only the body region.</li></ol></section>
+<section aria-labelledby="structure"><h2 id="structure">Site structure</h2>
+<p>The site map and navigation are based on four levels:</p>
+<ol class="copy-list"><li><strong>Homepage</strong> — search, popular tasks and links to each category.</li><li><strong>Category or section</strong> — one council service area, such as Transport and Streets.</li><li><strong>Topic</strong> — one subject inside a service area, such as Roads and highways.</li><li><strong>Subject (content)</strong> — one question or one task, such as Report a pothole. No page sits below it.</li></ol>
+<p>The path is Homepage &gt; Category/section &gt; Topic &gt; Subject (content). The “three clicks” rule is outdated, but on a large local government site this structure still keeps every page a few steps from the homepage.</p></section>
+<section aria-labelledby="stages"><h2 id="stages">Three stages</h2>
+<ol class="copy-list"><li><strong>Wireframes (this stage).</strong> Black, white and grey only. Structure and component behaviour, no colour or brand.</li><li><strong>Style guide.</strong> Apply a real visual language on top of the same components.</li><li><strong>Component suite.</strong> Harden the components into a documented, reusable library, ideally compatible with standard Jadu components.</li></ol></section>
+<section aria-labelledby="format"><h2 id="format">Format</h2>
+<p>Plain HTML, CSS and vanilla JavaScript, with no build step. Almost nothing needs JavaScript: <code>js/components.js</code> only drives the accordion and the header Menu and Search toggles.</p></section>
+<section aria-labelledby="concepts"><h2 id="concepts">Three navigation concepts</h2>
+<table><thead><tr><th>Concept</th><th>Organising principle</th><th>Landing pattern</th></tr></thead><tbody>
+<tr><td>1. Service directory</td><td>By service or topic</td><td>Search, popular tasks, service cards</td></tr>
+<tr><td>2. Task-based navigation</td><td>By what the user needs to do</td><td>Task quadrants</td></tr>
+<tr><td>3. Status and actions hub</td><td>By current status and quick action</td><td>Live updates, quick actions, accordions</td></tr></tbody></table>
+<p>They are three strategies for the same page. All share one shell: header, breadcrumb or page header, help callout, page feedback and footer. Only the body changes.</p></section>
+</main></div>
+<footer class="site-footer"><div class="container"><p class="site-footer__note">Your Council Wireframes. Stage 1: structure only.</p></div></footer>
+</body>
+</html>
