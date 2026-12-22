@@ -72,11 +72,12 @@ h3{font-size:var(--text-24);line-height:var(--leading-24);margin:0 0 var(--space
 .page-header__intro{margin:0;max-width:40rem;font-size:var(--text-24);line-height:var(--leading-24)}
 /* homepage header: tinted welcome band, stacked welcome text and search filling two of three columns from 40rem */
 .home-header{background:var(--color-page-header-bg);padding:var(--space-12) 0}
-.home-header__inner{display:grid;gap:var(--space-6)}
+.home-header__inner{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-6)}
+.home-header__content{min-width:0}
 .home-header h1{margin:0 0 var(--space-4)}
 .home-header__intro{margin:0;max-width:40rem;font-size:var(--text-24);line-height:var(--leading-24)}
 .home-header__search{margin-top:var(--space-6);max-width:40rem}
-@media(min-width:40rem){.home-header{padding:calc(var(--space-12) + var(--space-4)) 0}.home-header__inner{grid-template-columns:repeat(3,1fr);column-gap:var(--space-8)}.home-header__content{grid-column:1 / span 2}}
+@media(min-width:40rem){.home-header{padding:calc(var(--space-12) + var(--space-4)) 0}.home-header__inner{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--space-8)}.home-header__content{grid-column:1 / span 2}}
 .page-body{padding-top:var(--space-8)}
 /* content and 404 pages: one narrow column, capped so the lines stay readable */
 .container--narrow{max-width:calc(40rem + 2 * var(--space-4))}
